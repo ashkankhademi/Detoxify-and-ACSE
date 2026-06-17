@@ -1,0 +1,19 @@
+# --- Detoxify side ---
+torch>=2.0.0
+transformers>=4.34.0
+sentencepiece
+
+# --- ACSE side ---
+sentence-transformers
+scipy
+scikit-learn
+numpy
+
+# --- data + utils ---
+datasets>=2.14.0
+pandas
+tqdm
+
+# optional (ensemble training of homogeneous members, plotting)
+# pytorch-lightning>2
+# matplotlib
